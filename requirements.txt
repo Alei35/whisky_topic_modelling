@@ -1,0 +1,9 @@
+ipykernel
+jupyter
+matplotlib
+pandas
+transformers
+seaborn
+sentence-transformers
+umap-learn
+plotly
