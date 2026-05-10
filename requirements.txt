@@ -1,3 +1,4 @@
+bertopic
 ipykernel
 jupyter
 matplotlib
